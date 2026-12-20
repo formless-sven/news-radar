@@ -1,0 +1,1 @@
+{"name": "今日简报", "short_name": "简报", "start_url": ".", "display": "standalone", "background_color": "#faf6ec", "theme_color": "#faf6ec", "icons": [{"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
